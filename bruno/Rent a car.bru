@@ -1,0 +1,20 @@
+meta {
+  name: Rent a car
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:5052/rent
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "userId": "72cb13c6-3041-8934-a749-c768751b64bb",
+    "carId": "6c274883-4a76-3475-1f8c-ef82565bc969",
+    "startDate": "2026-04-13",
+    "endDate": "2026-04-14"
+  }
+}
